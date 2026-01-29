@@ -1,0 +1,19 @@
+{
+  "item.metauniverse.zx_rayer": "幻糖立方",
+  "item.metauniverse.mod_will_work": "投掷烟花",
+  "item.metauniverse.cheese": "奶酪",
+  "block.metauniverse.rayers_ore": "幻方原矿",
+  "itemGroup.metauniverse": "元件宇宙",
+  "item.metauniverse.redstone_pickaxe": "§6旭拟造:§r红石镐",
+  "item.metauniverse.redstone_sword": "§6旭拟造§r:红石剑",
+  "entity.metauniverse.throwable_firework": "投掷烟花",
+  "text.modintroduction": "欢迎来到§b元件宇宙！",
+  "text.modintroduction.main": "欢迎！这个Mod是我近段时间翻阅Minecraft代码并通过Fabric的官方教程爆肝理解出的Mod，练习的过程中实现了一些小巧思，祝大家玩得愉快！╰(*°▽°*)╯后面会实现维度和矿物生成相关的内容，敬请期待！",
+  "text.close": "返回游戏",
+  "text.close.next": "返回",
+  "text.modAuthor": "§6§b模组作者页",
+  "text.tips.modAuthor": "自！我！介！绍！（你知道的太多了……）",
+  "text.Authorinformation": "Mod制作：ZX_RAYERS",
+  "text.Authorinformation_1": "Mod由Fabric提供API编写",
+  "text.AuthorWebsite": "§l来Github支持我！"
+}

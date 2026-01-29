@@ -1,0 +1,19 @@
+{
+  "item.metauniverse.zx_rayer": "metauniverse",
+  "item.metauniverse.mod_will_work": "Fireworker",
+  "item.metauniverse.cheese": "cheese",
+  "block.metauniverse.rayers_ore": "Rayers Ore",
+  "itemGroup.metauniverse":"metauniverse",
+  "item.metauniverse.redstone_pickaxe": "§6Remake:§rRedStone Pickaxe",
+  "item.metauniverse.redstone_sword": "§6Remake:§rRedstone Sword",
+  "entity.metauniverse.throwable_firework": "Throwable Firework",
+  "text.modintroduction": "Welcome to §bMetauniverse",
+  "text.modintroduction.main": "Welcome! I paid a lot of hard work on reading the source code of Minecraft, through Fabric official guiding and consistent practices, I finally made this mod, wish you have a good time :)",
+  "text.close": "Back to Game",
+  "text.close.next": "Back",
+  "text.modAuthor": "§6§bMod Author Page",
+  "text.tips.modAuthor": "This is self introduction!(I just wanna to test the tip model...)",
+  "text.Authorinformation": "Mod by ZX_RAYERS",
+  "text.Authorinformation_1": "Mod Loader: Fabric",
+  "text.AuthorWebsite" : "§lGithub"
+}

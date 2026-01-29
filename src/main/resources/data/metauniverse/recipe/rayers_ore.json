@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "ore",
+  "group": "metauniverse",
+  "ingredients": [
+    "metauniverse:zx_rayer",
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "count": 1,
+    "id": "metauniverse:rayers_ore"
+  }
+}

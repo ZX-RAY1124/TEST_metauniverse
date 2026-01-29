@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "metauniverse",
+  "group": "metauniverse",
+  "ingredients": [
+    "minecraft:gunpowder",
+    "minecraft:blaze_powder"
+  ],
+  "result": {
+    "count": 5,
+    "id": "metauniverse:mod_will_work"
+  }
+}

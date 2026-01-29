@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "metauniverse:item/redstone_pickaxe"
+  }
+}
